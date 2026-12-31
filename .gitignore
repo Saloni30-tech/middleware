@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.local
+*.pem
+secrets.json
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+vendor/
+
+# Build Outputs & Logs
+dist/
+build/
+out/
+*.log
+npm-debug.log*
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
