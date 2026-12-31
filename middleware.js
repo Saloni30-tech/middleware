@@ -3,10 +3,15 @@
 //middleware is a nothing but a function
  const express=require("express")
  const app=express()
-app.use((req,res,next)=>{
+ function logger(req,res,next){
+// app.use((req,res,next)=>{
     console.log("Middleware hit")
     next()
-})
+
+}
+
+// app.use(logger) //ye khud ek middleware hain isliye call nahi kiya hain ,factory function return middleware hain
+app.use(express.json()) //return middleware
 
 
 app.get("/",(req,res)=>{
@@ -25,4 +30,4 @@ app.get("/",(req,res)=>{
  })
 
 
- app.listen(4010)
+ app.listen(4011)
